@@ -2,9 +2,349 @@
   "version": 1,
   "files": [
     {
-      "path": "firmware/R390XXU0AZA3/language_en.res",
+      "path": "firmware/R390XXU0AZA3/languages/language_ar.res",
+      "size": 1125413,
+      "sha256": "574f6d39c43ec2c6797596589edf2de7b16261bb0a4c0164ca214cfc4a1cf36a"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_az_rAZ.res",
+      "size": 430605,
+      "sha256": "e895726ef6debd77f3b750f1e03787b2e2c360fdec4ff9efb2bd22abd5eec7b2"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_be_rBY.res",
+      "size": 566864,
+      "sha256": "e6befbeceda20a6f8a3220db2b852a53b0e5a9d322e50f31a8aba674f1922bfd"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_bg.res",
+      "size": 551442,
+      "sha256": "5052d6df4153f4474fd9a2038164d1325cfca8a2c8b27c6e519147bd58310c0b"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_bn_rBD.res",
+      "size": 946873,
+      "sha256": "c8be0721559de231f35b2f4fbde0669691cd457627adb9f545ba83ea258926d0"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_bn_rIN.res",
+      "size": 957625,
+      "sha256": "4d702ff9f90d7e5b599e55b06653e89009b026de20685e532aa4b208c56dd75f"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_bs.res",
+      "size": 421440,
+      "sha256": "54a86824cfd10aabddcc8d2e2934a9ed496f3300bfbee1c7889486e2355032d6"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_ca.res",
+      "size": 427338,
+      "sha256": "d84bea71740e7d47d39701e1d16c84bc0166f6db96cdc98bd7e55f36ef035f09"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_cs.res",
+      "size": 433055,
+      "sha256": "ae985e3d63dc954d91d7760aebadebed7d565e4614acff49dd7d0bbad47d56e3"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_da.res",
+      "size": 414366,
+      "sha256": "9161b33110b34be5f505fc3db9e022dee07e405232b6335f77f26aff242297fb"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_de.res",
+      "size": 427535,
+      "sha256": "f155e9097ed26862a27fead4f1ff47b4b098b5948f53eb597aff6b9935bf7baf"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_el.res",
+      "size": 584604,
+      "sha256": "5453c6dc1591b73ccd1dcae052ed5ccd90c07c032b7231f275981dd803e6a3cb"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_en_rCA.res",
+      "size": 400034,
+      "sha256": "df1ab553aab87c1a2ee42472007aebe014305f7b854f89bd0827334cfe26b3cf"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_en_rPH.res",
+      "size": 400080,
+      "sha256": "aabcdf0dada7719d632bfef7e35d2d83fc942a65d7342a280e4b5c6f9f5fa517"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_en_rUS.res",
+      "size": 399939,
+      "sha256": "e8fa46aa364845db6f8083eb6a7409ac5957b225deb7f2320597aa925387267d"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_en.res",
       "size": 398948,
       "sha256": "64779fa27c22ca62727b303d5734b8acd283c5e064b25bcf3b0fc59b8d366e63"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_es_rES.res",
+      "size": 426570,
+      "sha256": "3acfc29c8656a703c3ac8acc098f218aae658dc9a820b399ed92ef59b3804c6c"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_es_rUS.res",
+      "size": 424845,
+      "sha256": "144bc74d094799737552f169ced7def1462f264112451397e6301e07d63fa212"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_et_rEE.res",
+      "size": 410382,
+      "sha256": "69b4eb596df26b3c48be0d4ae5bd8e753608345ef8c70049131925f009f1e5b0"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_eu_rES.res",
+      "size": 411271,
+      "sha256": "30f754b51151e53c757d430fcb0a191c0f5ed416224f350558d5a95faf800166"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_fa.res",
+      "size": 856196,
+      "sha256": "e762a4ca4f051658b1fe1b2cb2a93ea549ba5c223079b15b5378efb039741e04"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_fi.res",
+      "size": 412485,
+      "sha256": "5dd96f612e2e9ca3e008339805f444c82fba0c7a9384102753bfe6e4b81b7a4a"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_fr_rCA.res",
+      "size": 431635,
+      "sha256": "ff0f860ba2c0472af9e03f85870dab691eee74a86776172fe26c79103850fa97"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_fr.res",
+      "size": 435443,
+      "sha256": "20e7c405388d7223c23393fd411f6052d296271ddb344b002beaaf98afa0cf9d"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_ga.res",
+      "size": 423762,
+      "sha256": "4b82bc18dce8bf9b195f6424d8080b0880b5c475c1821040d139c62ffcdca07a"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_gl_rES.res",
+      "size": 425816,
+      "sha256": "369a2bdec4baa31965a1408ca412d3de586141e2a548b651cbde5beef04652fb"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_hi.res",
+      "size": 978915,
+      "sha256": "f8bcfa6f9be0b5d0d9b77addd257d4d8197874d72e01ed6b26a7c371bc8b1398"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_hr.res",
+      "size": 421798,
+      "sha256": "5c3ae91d66190f14c714a3ca81f667a323f0d8c8e699af66d9ee77d0be59c7bd"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_hu.res",
+      "size": 433459,
+      "sha256": "5f1a8614d679dad4163c94de047799c42ce3d9983f2009472d8202ba4ff6d771"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_hy_rAM.res",
+      "size": 593950,
+      "sha256": "f96a6fd9004a1edf382bf5e49310b92fcbb43c448029eb5f0388b62eda705874"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_in.res",
+      "size": 404907,
+      "sha256": "3934337daf14257db0edb3729d79023e6ecf29e859c4adb5409b636cfc3dad19"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_is_rIS.res",
+      "size": 429206,
+      "sha256": "806b7dc6f5f84fe65376ab2c34d9e335b452b66a300a9a6fdea18b6144d16900"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_it.res",
+      "size": 420927,
+      "sha256": "3c2aa4e09acb3ec3e495bd21c49bbc7d8662f86a7b314859fdc7219787483736"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_iw.res",
+      "size": 483974,
+      "sha256": "626ac2d6e7132f5256335794d3899067c5999af06d3f9546e13c638e6a425a61"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_ja.res",
+      "size": 1156807,
+      "sha256": "0b52f87480795b9a757847f844a205a0eddcb5952eb27b6e36512dd51b30ac0e"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_ka_rGE.res",
+      "size": 612432,
+      "sha256": "bf74d248b6df7f59bd841cc525411ed37c33185684d82169fa270509090e04c6"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_kk_rKZ.res",
+      "size": 558432,
+      "sha256": "4e8c311f585e574e24be8c4b37d401b48ddfd65514d09a51c01febe3b0682875"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_ko.res",
+      "size": 926326,
+      "sha256": "c18fd6698c9f1da449ddb18d1b2b29b4de06219d24e7a7d76da6f80a24487c92"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_ky_rKG.res",
+      "size": 554148,
+      "sha256": "39dfbc8d5e485d88f392e4f0bce408e0e249acfc346de82e2f581b7304696197"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_lt.res",
+      "size": 435277,
+      "sha256": "39327e49c4f0206ba5d243b72bf25f7d24ec37fb51c2179c4910ec9693b3a629"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_lv.res",
+      "size": 432745,
+      "sha256": "c9b382c8c159eb08d30938f8afc05b00c38718887f65225b4c0d764d0e8be73c"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_mk_rMK.res",
+      "size": 562485,
+      "sha256": "97b70051a6b3dbe1198e1dd14045f4d8fc9dea114068825fd3eb16a0885e6c1f"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_mn_rMN.res",
+      "size": 538126,
+      "sha256": "01352a7691e230b77feb062dee291ed427f9f723dc803659c192a189e4a5baec"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_mr_rIN.res",
+      "size": 996385,
+      "sha256": "72037ac2f7686b1d9a52b39b85b14790b39b7aa9cf89ca646d1675ee77c4186b"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_ms_rMY.res",
+      "size": 410454,
+      "sha256": "f41f920e3219dc95aa1714262fc6c2c17c5c7c4bdd1a758124acce56f35daf80"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_nb.res",
+      "size": 408359,
+      "sha256": "ff421ff1c1ab1924108deb24a9e50068ddddfa16afc6df5967244a3c060ca885"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_nl.res",
+      "size": 409360,
+      "sha256": "0a78d665dde213a951f4d404e22443b1643e7d889298205020b892ae51922734"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_pl.res",
+      "size": 437965,
+      "sha256": "09ebabd66e03919f75a9e81f7f604772cac2184d760937bd3da4810df2bd9d07"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_pt_rBR.res",
+      "size": 428915,
+      "sha256": "b709668dae9341f178988dd4c792d342d27fc5ff9f46e3eb63617633725c8bf6"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_pt_rPT.res",
+      "size": 434034,
+      "sha256": "1683a7913db57c6d832e08b9687abab0274047cb5d35d2f868fb55f6df7e2972"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_ro.res",
+      "size": 424738,
+      "sha256": "23ef666b138697b13366e26393f631c38e714991813c6479f2bc923040bf82e4"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_ru.res",
+      "size": 563119,
+      "sha256": "09ec0a30184c65d514d638c472b5f48cd9131f656f3e1284bbd7308645d76c4f"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_sk.res",
+      "size": 441130,
+      "sha256": "ca544ff111d5a50f00a0866244813833d8f005c2ab10178855ec045dd2c99a00"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_sl.res",
+      "size": 415730,
+      "sha256": "750ae85dc7fbc3ecbe451640c49e722b65914e7f17f3853ab0c6352d4ae16e8b"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_sq_rAL.res",
+      "size": 421932,
+      "sha256": "b5b4b02a38acda68534254f37cc294b357d3ffcd15c38b8514af874988705d89"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_sr.res",
+      "size": 420672,
+      "sha256": "bb495ba71896e4a3ffe037b7e690ebb8c230321792d3c51b4be0ea2aed15ccda"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_sv.res",
+      "size": 412691,
+      "sha256": "6b30098744b494fd4ee6ee1945488da97d948b14b1ea417c4a897f00690eae9a"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_tg.res",
+      "size": 558035,
+      "sha256": "f985c28a5c5447d04c6e5f1bc4b11958d23cc193d06384a1d2305ffdb3c2f6a6"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_th.res",
+      "size": 592578,
+      "sha256": "1f3956401cd55df131649c9e9338bddb569f14ff4b261292440335bd533a69c0"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_tk.res",
+      "size": 429033,
+      "sha256": "2f04e15a73d9b5ad479b75cf4d8a1fef297f1ffc911f8814cb02845842d0bada"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_tl.res",
+      "size": 413598,
+      "sha256": "afd25f9e4c1941a0c096c0a9a20914857936d60d75603fd16ee76a91e8c35cea"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_tr.res",
+      "size": 421106,
+      "sha256": "64bb76cef4cd158df3ab41fe31959a493b1543372f940a586cb3778cba9098a1"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_uk.res",
+      "size": 560372,
+      "sha256": "fd66ace59cf5133d0d14c4f913bfa7afe14e47da5b357d06be2fbce499d7582c"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_ur_rPK.res",
+      "size": 820942,
+      "sha256": "6f0eb9de3a8836f23e4de0c4af75e030da1537677609c6625de58ccedfd1c148"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_uz_rUZ.res",
+      "size": 414670,
+      "sha256": "7a3ca7c51bc251f7370ff48771cc576c2e07290116da665b940d1b049e7a74db"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_vi.res",
+      "size": 515415,
+      "sha256": "698fdf73a785f70e76c2bbab9da61da19915dff5046dce48bc706800b8978eee"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_zh_rCN.res",
+      "size": 1295872,
+      "sha256": "d6c6142eb40fa2dc88f3243b05a141f86f720fa3704df0d5f40bce712cbc4ca8"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_zh_rHK.res",
+      "size": 1275016,
+      "sha256": "d6013b4d1610f2cb68d892e2229cba7327c7d24346562f8bde26acafe76c4ab4"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/languages/language_zh_rTW.res",
+      "size": 1351548,
+      "sha256": "ae6192b6159b4fc30a398d6505dd8b7ca457efbddf4d1885053ed26c5c402933"
     },
     {
       "path": "firmware/R390XXU0AZA3/main-aza3.bin",

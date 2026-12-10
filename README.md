@@ -7,7 +7,8 @@ open-source watch-face editor, reads its stock faces and fonts from here.
 | Path | What it is |
 | --- | --- |
 | `stock/` | Every stock watch face Samsung's store offers for the Fit3 (`SM-R390_<id>_256x402.bin`), and `catalogue.json` with their store ids and names |
-| `firmware/R390XXU0AZA3/` | The R390XXU0AZA3 firmware: the update package, its main image and the English language pack |
+| `firmware/R390XXU0AZA3/` | The R390XXU0AZA3 firmware: `stock-aza3.bin`, the update package as Samsung ships it, and `main-aza3.bin`, the main program taken out of it |
+| `firmware/R390XXU0AZA3/languages/` | The 69 language packs of that package, unzipped as the watch keeps the chosen one at `/user/language.res`: the interface's strings and the fonts it draws them with, some of which watch faces use too (`scripts/languages.py` takes them out) |
 | `fonts/fontpack.json` | The text glyphs the firmware draws faces with, extracted from that firmware's ROM by Tique's emulator |
 | `manifest.json` | The size and sha256 of every file, to check a copy from any mirror |
 
