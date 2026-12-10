@@ -1,0 +1,502 @@
+[
+  {
+    "id": "00112",
+    "appId": "com.samsung.fit3watchface.sm_r390_0112",
+    "name": "Black and white"
+  },
+  {
+    "id": "00254",
+    "appId": "com.samsung.fit3watchface.sm_r390_0254",
+    "name": "Photos"
+  },
+  {
+    "id": "00013",
+    "appId": "com.samsung.fit3watchface.sm_r390_0013",
+    "name": "Wish"
+  },
+  {
+    "id": "00016",
+    "appId": "com.samsung.fit3watchface.sm_r390_0016",
+    "name": "Progress gauge 1"
+  },
+  {
+    "id": "00019",
+    "appId": "com.samsung.fit3watchface.sm_r390_0019",
+    "name": "Big Time"
+  },
+  {
+    "id": "00021",
+    "appId": "com.samsung.fit3watchface.sm_r390_0021",
+    "name": "Active"
+  },
+  {
+    "id": "00023",
+    "appId": "com.samsung.fit3watchface.sm_r390_0023",
+    "name": "Progress gauge 2"
+  },
+  {
+    "id": "00030",
+    "appId": "com.samsung.fit3watchface.sm_r390_0030",
+    "name": "Modern Minimalist"
+  },
+  {
+    "id": "00034",
+    "appId": "com.samsung.fit3watchface.sm_r390_0034",
+    "name": "Color Pie"
+  },
+  {
+    "id": "00038",
+    "appId": "com.samsung.fit3watchface.sm_r390_0038",
+    "name": "Basic clock"
+  },
+  {
+    "id": "00051",
+    "appId": "com.samsung.fit3watchface.sm_r390_0051",
+    "name": "Partial ring"
+  },
+  {
+    "id": "00072",
+    "appId": "com.samsung.fit3watchface.sm_r390_0072",
+    "name": "Time frame"
+  },
+  {
+    "id": "00001",
+    "appId": "com.samsung.fit3watchface.sm_r390_0001",
+    "name": "Analog 1"
+  },
+  {
+    "id": "00100",
+    "appId": "com.samsung.fit3watchface.sm_r390_0100",
+    "name": "Roaming Clock"
+  },
+  {
+    "id": "00102",
+    "appId": "com.samsung.fit3watchface.sm_r390_0102",
+    "name": "Fitness pro 1"
+  },
+  {
+    "id": "00107",
+    "appId": "com.samsung.fit3watchface.sm_r390_0107",
+    "name": "Dot pattern"
+  },
+  {
+    "id": "00089",
+    "appId": "com.samsung.fit3watchface.sm_r390_0089",
+    "name": "Activity bars"
+  },
+  {
+    "id": "00093",
+    "appId": "com.samsung.fit3watchface.sm_r390_0093",
+    "name": "Elegant"
+  },
+  {
+    "id": "00069",
+    "appId": "com.samsung.fit3watchface.sm_r390_0069",
+    "name": "Three rings"
+  },
+  {
+    "id": "00079",
+    "appId": "com.samsung.fit3watchface.sm_r390_0079",
+    "name": "Step streak"
+  },
+  {
+    "id": "00039",
+    "appId": "com.samsung.fit3watchface.sm_r390_0039",
+    "name": "Sand dune"
+  },
+  {
+    "id": "00046",
+    "appId": "com.samsung.fit3watchface.sm_r390_0046",
+    "name": "Minimalist"
+  },
+  {
+    "id": "00025",
+    "appId": "com.samsung.fit3watchface.sm_r390_0025",
+    "name": "Animals"
+  },
+  {
+    "id": "00028",
+    "appId": "com.samsung.fit3watchface.sm_r390_0028",
+    "name": "Info brick"
+  },
+  {
+    "id": "00035",
+    "appId": "com.samsung.fit3watchface.sm_r390_0035",
+    "name": "Landscape painting"
+  },
+  {
+    "id": "00012",
+    "appId": "com.samsung.fit3watchface.sm_r390_0012",
+    "name": "Color duo"
+  },
+  {
+    "id": "00020",
+    "appId": "com.samsung.fit3watchface.sm_r390_0020",
+    "name": "Analog 2"
+  },
+  {
+    "id": "00005",
+    "appId": "com.samsung.fit3watchface.sm_r390_0005",
+    "name": "Digital heart"
+  },
+  {
+    "id": "00006",
+    "appId": "com.samsung.fit3watchface.sm_r390_0006",
+    "name": "Info 4"
+  },
+  {
+    "id": "00008",
+    "appId": "com.samsung.fit3watchface.sm_r390_0008",
+    "name": "Info 2"
+  },
+  {
+    "id": "00036",
+    "appId": "com.samsung.fit3watchface.sm_r390_0036",
+    "name": "Spring ducks"
+  },
+  {
+    "id": "00004",
+    "appId": "com.samsung.fit3watchface.sm_r390_0004",
+    "name": "Tracker2"
+  },
+  {
+    "id": "00002",
+    "appId": "com.samsung.fit3watchface.sm_r390_0002",
+    "name": "Layered circles"
+  },
+  {
+    "id": "00015",
+    "appId": "com.samsung.fit3watchface.sm_r390_0015",
+    "name": "Tracker 1"
+  },
+  {
+    "id": "00011",
+    "appId": "com.samsung.fit3watchface.sm_r390_0011",
+    "name": "Big info"
+  },
+  {
+    "id": "00124",
+    "appId": "com.samsung.fit3watchface.sm_r390_0124",
+    "name": "Activity lanes"
+  },
+  {
+    "id": "00121",
+    "appId": "com.samsung.fit3watchface.sm_r390_0121",
+    "name": "Cosmic city"
+  },
+  {
+    "id": "00122",
+    "appId": "com.samsung.fit3watchface.sm_r390_0122",
+    "name": "Mountain scape"
+  },
+  {
+    "id": "00123",
+    "appId": "com.samsung.fit3watchface.sm_r390_0123",
+    "name": "Dissolving digital"
+  },
+  {
+    "id": "00115",
+    "appId": "com.samsung.fit3watchface.sm_r390_0115",
+    "name": "Minimalist analog"
+  },
+  {
+    "id": "00116",
+    "appId": "com.samsung.fit3watchface.sm_r390_0116",
+    "name": "Floating silk"
+  },
+  {
+    "id": "00117",
+    "appId": "com.samsung.fit3watchface.sm_r390_0117",
+    "name": "Charged up"
+  },
+  {
+    "id": "00118",
+    "appId": "com.samsung.fit3watchface.sm_r390_0118",
+    "name": "Candy companions"
+  },
+  {
+    "id": "00119",
+    "appId": "com.samsung.fit3watchface.sm_r390_0119",
+    "name": "Spiral"
+  },
+  {
+    "id": "00120",
+    "appId": "com.samsung.fit3watchface.sm_r390_0120",
+    "name": "Classic digital"
+  },
+  {
+    "id": "00111",
+    "appId": "com.samsung.fit3watchface.sm_r390_0111",
+    "name": "Multiplex digital"
+  },
+  {
+    "id": "00113",
+    "appId": "com.samsung.fit3watchface.sm_r390_0113",
+    "name": "Panel gradient"
+  },
+  {
+    "id": "00114",
+    "appId": "com.samsung.fit3watchface.sm_r390_0114",
+    "name": "Hanging ribbons"
+  },
+  {
+    "id": "00108",
+    "appId": "com.samsung.fit3watchface.sm_r390_0108",
+    "name": "Step count"
+  },
+  {
+    "id": "00109",
+    "appId": "com.samsung.fit3watchface.sm_r390_0109",
+    "name": "Starburst"
+  },
+  {
+    "id": "00110",
+    "appId": "com.samsung.fit3watchface.sm_r390_0110",
+    "name": "Big hours"
+  },
+  {
+    "id": "00105",
+    "appId": "com.samsung.fit3watchface.sm_r390_0105",
+    "name": "Fitness pro 2"
+  },
+  {
+    "id": "00106",
+    "appId": "com.samsung.fit3watchface.sm_r390_0106",
+    "name": "Fitness pro 3"
+  },
+  {
+    "id": "00101",
+    "appId": "com.samsung.fit3watchface.sm_r390_0101",
+    "name": "Analog 3"
+  },
+  {
+    "id": "00103",
+    "appId": "com.samsung.fit3watchface.sm_r390_0103",
+    "name": "Colorbands"
+  },
+  {
+    "id": "00104",
+    "appId": "com.samsung.fit3watchface.sm_r390_0104",
+    "name": "Digital"
+  },
+  {
+    "id": "00092",
+    "appId": "com.samsung.fit3watchface.sm_r390_0092",
+    "name": "Peaceful peak"
+  },
+  {
+    "id": "00094",
+    "appId": "com.samsung.fit3watchface.sm_r390_0094",
+    "name": "Passing note"
+  },
+  {
+    "id": "00096",
+    "appId": "com.samsung.fit3watchface.sm_r390_0096",
+    "name": "Puzzle time"
+  },
+  {
+    "id": "00097",
+    "appId": "com.samsung.fit3watchface.sm_r390_0097",
+    "name": "Beach sunset"
+  },
+  {
+    "id": "00099",
+    "appId": "com.samsung.fit3watchface.sm_r390_0099",
+    "name": "Square hours"
+  },
+  {
+    "id": "00081",
+    "appId": "com.samsung.fit3watchface.sm_r390_0081",
+    "name": "Vintage record"
+  },
+  {
+    "id": "00083",
+    "appId": "com.samsung.fit3watchface.sm_r390_0083",
+    "name": "Ink butterfly"
+  },
+  {
+    "id": "00087",
+    "appId": "com.samsung.fit3watchface.sm_r390_0087",
+    "name": "Linked circles"
+  },
+  {
+    "id": "00078",
+    "appId": "com.samsung.fit3watchface.sm_r390_0078",
+    "name": "Rounded"
+  },
+  {
+    "id": "00080",
+    "appId": "com.samsung.fit3watchface.sm_r390_0080",
+    "name": "Modern life"
+  },
+  {
+    "id": "00076",
+    "appId": "com.samsung.fit3watchface.sm_r390_0076",
+    "name": "Four rings"
+  },
+  {
+    "id": "00077",
+    "appId": "com.samsung.fit3watchface.sm_r390_0077",
+    "name": "3D time"
+  },
+  {
+    "id": "00070",
+    "appId": "com.samsung.fit3watchface.sm_r390_0070",
+    "name": "Mirror digital"
+  },
+  {
+    "id": "00071",
+    "appId": "com.samsung.fit3watchface.sm_r390_0071",
+    "name": "Classic clock"
+  },
+  {
+    "id": "00074",
+    "appId": "com.samsung.fit3watchface.sm_r390_0074",
+    "name": "Shifting scale"
+  },
+  {
+    "id": "00066",
+    "appId": "com.samsung.fit3watchface.sm_r390_0066",
+    "name": "Angled info"
+  },
+  {
+    "id": "00068",
+    "appId": "com.samsung.fit3watchface.sm_r390_0068",
+    "name": "Stylish gradient"
+  },
+  {
+    "id": "00061",
+    "appId": "com.samsung.fit3watchface.sm_r390_0061",
+    "name": "Equalizer"
+  },
+  {
+    "id": "00064",
+    "appId": "com.samsung.fit3watchface.sm_r390_0064",
+    "name": "Dreamy depth"
+  },
+  {
+    "id": "00059",
+    "appId": "com.samsung.fit3watchface.sm_r390_0059",
+    "name": "Blending colors"
+  },
+  {
+    "id": "00060",
+    "appId": "com.samsung.fit3watchface.sm_r390_0060",
+    "name": "Retro"
+  },
+  {
+    "id": "00058",
+    "appId": "com.samsung.fit3watchface.sm_r390_0058",
+    "name": "Triple subdial"
+  },
+  {
+    "id": "00050",
+    "appId": "com.samsung.fit3watchface.sm_r390_0050",
+    "name": "Staggered blocks"
+  },
+  {
+    "id": "00057",
+    "appId": "com.samsung.fit3watchface.sm_r390_0057",
+    "name": "Pencil time"
+  },
+  {
+    "id": "00049",
+    "appId": "com.samsung.fit3watchface.sm_r390_0049",
+    "name": "Detailed dashboard"
+  },
+  {
+    "id": "00048",
+    "appId": "com.samsung.fit3watchface.sm_r390_0048",
+    "name": "Simple data"
+  },
+  {
+    "id": "00044",
+    "appId": "com.samsung.fit3watchface.sm_r390_0044",
+    "name": "Summer beach"
+  },
+  {
+    "id": "00047",
+    "appId": "com.samsung.fit3watchface.sm_r390_0047",
+    "name": "Mirrored curves"
+  },
+  {
+    "id": "00033",
+    "appId": "com.samsung.fit3watchface.sm_r390_0033",
+    "name": "Flower"
+  },
+  {
+    "id": "00043",
+    "appId": "com.samsung.fit3watchface.sm_r390_0043",
+    "name": "Activity arc"
+  },
+  {
+    "id": "00032",
+    "appId": "com.samsung.fit3watchface.sm_r390_0032",
+    "name": "Simple Classic"
+  },
+  {
+    "id": "00031",
+    "appId": "com.samsung.fit3watchface.sm_r390_0031",
+    "name": "Casual Minimalist"
+  },
+  {
+    "id": "00027",
+    "appId": "com.samsung.fit3watchface.sm_r390_0027",
+    "name": "Fresh"
+  },
+  {
+    "id": "00029",
+    "appId": "com.samsung.fit3watchface.sm_r390_0029",
+    "name": "Simple analog"
+  },
+  {
+    "id": "00022",
+    "appId": "com.samsung.fit3watchface.sm_r390_0022",
+    "name": "Dynamic digital"
+  },
+  {
+    "id": "00026",
+    "appId": "com.samsung.fit3watchface.sm_r390_0026",
+    "name": "Intrepid"
+  },
+  {
+    "id": "00024",
+    "appId": "com.samsung.fit3watchface.sm_r390_0024",
+    "name": "Cute character"
+  },
+  {
+    "id": "00018",
+    "appId": "com.samsung.fit3watchface.sm_r390_0018",
+    "name": "Large"
+  },
+  {
+    "id": "00017",
+    "appId": "com.samsung.fit3watchface.sm_r390_0017",
+    "name": "Simple"
+  },
+  {
+    "id": "00014",
+    "appId": "com.samsung.fit3watchface.sm_r390_0014",
+    "name": "Date window"
+  },
+  {
+    "id": "00009",
+    "appId": "com.samsung.fit3watchface.sm_r390_0009",
+    "name": "Info 3"
+  },
+  {
+    "id": "00010",
+    "appId": "com.samsung.fit3watchface.sm_r390_0010",
+    "name": "Info 5"
+  },
+  {
+    "id": "00007",
+    "appId": "com.samsung.fit3watchface.sm_r390_0007",
+    "name": "Info 1"
+  },
+  {
+    "id": "00003",
+    "appId": "com.samsung.fit3watchface.sm_r390_0003",
+    "name": "Basic dashboard"
+  }
+]

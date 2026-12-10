@@ -1,0 +1,24 @@
+# Galaxy Fit3 archive
+
+A preservation archive of what custom watch faces for the Samsung Galaxy Fit3 (SM-R390) depend on, so the band stays
+usable and moddable if Samsung's servers for it go away. [Tique](https://github.com/PedroDeSanti/tique), a free and
+open-source watch-face editor, reads its stock faces and fonts from here.
+
+| Path | What it is |
+| --- | --- |
+| `stock/` | Every stock watch face Samsung's store offers for the Fit3 (`SM-R390_<id>_256x402.bin`), and `catalogue.json` with their store ids and names |
+| `firmware/R390XXU0AZA3/` | The R390XXU0AZA3 firmware: the update package, its main image and the English language pack |
+| `fonts/fontpack.json` | The text glyphs the firmware draws faces with, extracted from that firmware's ROM by Tique's emulator |
+| `manifest.json` | The size and sha256 of every file, to check a copy from any mirror |
+
+The files are served with open CORS at `https://pedrodesanti.github.io/fit3-archive/<path>`. A copy is kept on the
+Internet Archive.
+
+A weekly workflow adds the faces Samsung's store gains, for as long as the store is up.
+
+## About the files
+
+These files are Samsung's. They were downloaded from Samsung's own public store and firmware package, unchanged (the
+font pack is a conversion of the firmware's glyphs), and are kept here only so that owners of the hardware can go on
+using it. This archive is not affiliated with or endorsed by Samsung. If you hold rights to any of these files and
+want them removed, open an issue.

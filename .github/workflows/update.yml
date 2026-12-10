@@ -1,0 +1,49 @@
+name: Update
+
+# Adds the faces Samsung's store gained since the last run, with Tique's own downloader, and
+# refreshes the manifest. While the store is down, nothing changes and the archive stays as it is.
+on:
+  schedule:
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: PedroDeSanti/tique
+          path: tique
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.2
+
+      - run: bun install --frozen-lockfile
+        working-directory: tique
+
+      - name: Download new faces into stock/
+        run: |
+          mkdir -p tique/corpus
+          ln -s "$GITHUB_WORKSPACE/stock" tique/corpus/stock
+          bun run fetch-stock
+        working-directory: tique
+
+      - run: node scripts/manifest.mjs
+
+      - name: Commit what changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add stock manifest.json
+          git diff --cached --quiet || git commit -m "chore: archive the faces samsung's store added" && git push

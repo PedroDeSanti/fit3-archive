@@ -1,0 +1,525 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "firmware/R390XXU0AZA3/language_en.res",
+      "size": 398948,
+      "sha256": "64779fa27c22ca62727b303d5734b8acd283c5e064b25bcf3b0fc59b8d366e63"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/main-aza3.bin",
+      "size": 3371348,
+      "sha256": "3c579693ceba6faff72598ebb4b828b3d54562411794293d2cb9f60693e6cdf0"
+    },
+    {
+      "path": "firmware/R390XXU0AZA3/stock-aza3.bin",
+      "size": 18265369,
+      "sha256": "25e692badec82afe111c517c19c5dbdb1d28c8558c2b027143c43f5c8d05998a"
+    },
+    {
+      "path": "fonts/fontpack.json",
+      "size": 609536,
+      "sha256": "917b96d8f8f9cf50d2e31fdbce860716d5a67d386c933706ef596f646727e4e5"
+    },
+    {
+      "path": "stock/catalogue.json",
+      "size": 10927,
+      "sha256": "37ccaba6b08819ec85187bf3ff3eac7c2ca39214b23448a1d7ec07aea1321672"
+    },
+    {
+      "path": "stock/SM-R390_00001_256x402.bin",
+      "size": 1887727,
+      "sha256": "8b689f8d9d862997d9db63d259c9d66c203393fdeafc11368640dd36e389f014"
+    },
+    {
+      "path": "stock/SM-R390_00002_256x402.bin",
+      "size": 2022524,
+      "sha256": "a4d38fcf2863d25a3b453870a3ff430396efd23cb961d45280d32071f1e48c19"
+    },
+    {
+      "path": "stock/SM-R390_00003_256x402.bin",
+      "size": 1792436,
+      "sha256": "080c54ee47ad0cd35336a47c1e3f5df805fd6a51ab14c9fb4c03a1bde8524f2f"
+    },
+    {
+      "path": "stock/SM-R390_00004_256x402.bin",
+      "size": 1551953,
+      "sha256": "68834d6db4d91bd3293c33b50af337e7b5d6b0f41ce05364be006322392d4ab3"
+    },
+    {
+      "path": "stock/SM-R390_00005_256x402.bin",
+      "size": 1684872,
+      "sha256": "d6d6047d8305fab4bff6acc988f2c14009e956e1fc76572bc9f31df69a8f4e42"
+    },
+    {
+      "path": "stock/SM-R390_00006_256x402.bin",
+      "size": 1019346,
+      "sha256": "15dbe0bd22e0b755256fb3fab8fe0f5181153a2cb9fc9eff838133e72bd45067"
+    },
+    {
+      "path": "stock/SM-R390_00007_256x402.bin",
+      "size": 3011360,
+      "sha256": "39ef7a99225ba61c35de6e3c92611d67860b8b135fd08856ed9fbf2cd50cf7e0"
+    },
+    {
+      "path": "stock/SM-R390_00008_256x402.bin",
+      "size": 1509062,
+      "sha256": "16550531c7aad79d554cc9c62c2aa70de9000ed2a862386622a7e4b46ad0613c"
+    },
+    {
+      "path": "stock/SM-R390_00009_256x402.bin",
+      "size": 1943315,
+      "sha256": "a21e4c253c52b087e1ef401c60d47c619b6b0afca99a95b16ffe70ab97e77533"
+    },
+    {
+      "path": "stock/SM-R390_00010_256x402.bin",
+      "size": 1601061,
+      "sha256": "1036d91229e0eb557568a915bc2f72d83cfef7c62616dba418f47b767c8911f0"
+    },
+    {
+      "path": "stock/SM-R390_00011_256x402.bin",
+      "size": 1316391,
+      "sha256": "b0e0f859d2d06149cf3aab5e6acb9e710075a9088ed5634da2e2211ea189c2f2"
+    },
+    {
+      "path": "stock/SM-R390_00012_256x402.bin",
+      "size": 2116896,
+      "sha256": "f7dab4bcf7946dfdd7ccfaad5a296fceaebff05c3ed960aceaa8be597a972fd9"
+    },
+    {
+      "path": "stock/SM-R390_00013_256x402.bin",
+      "size": 2648016,
+      "sha256": "4794ea08622bd70f870c384270a1e2710a5e871a9b7a2db7cd693b0646fc9637"
+    },
+    {
+      "path": "stock/SM-R390_00014_256x402.bin",
+      "size": 3006427,
+      "sha256": "36531c94c1218918a47dbf304c52ac39aaa17b49021ab6ad0f58b88536d75be7"
+    },
+    {
+      "path": "stock/SM-R390_00015_256x402.bin",
+      "size": 3291401,
+      "sha256": "c764d7faaca6f3ff8e487fdadcdc6dfe758eb4bc34603ccfb190f246f7f6d2bd"
+    },
+    {
+      "path": "stock/SM-R390_00016_256x402.bin",
+      "size": 3158418,
+      "sha256": "8d4eb22d2f25afcf1abd07e8f63a1bc9cdc46c5c3522aa4586812ccee95153a3"
+    },
+    {
+      "path": "stock/SM-R390_00017_256x402.bin",
+      "size": 1628173,
+      "sha256": "3468564d88e1ea2de1b4c96e6b294cc51a0b7df5ef093c4749c6e124c0d40052"
+    },
+    {
+      "path": "stock/SM-R390_00018_256x402.bin",
+      "size": 1752853,
+      "sha256": "8566ef5e49ce0f8bd9ed3526f93db71aef6e7484050c36562bdf944fd2c69340"
+    },
+    {
+      "path": "stock/SM-R390_00019_256x402.bin",
+      "size": 3747987,
+      "sha256": "b5c2506975f72d5bd869f398a9035b34e07014063b13316525f92a5aedff24c4"
+    },
+    {
+      "path": "stock/SM-R390_00020_256x402.bin",
+      "size": 2015383,
+      "sha256": "33d20c2512516586ad65dd6e5112e2b1f6425cba7e22b4d0b7dcf084c15cfd97"
+    },
+    {
+      "path": "stock/SM-R390_00021_256x402.bin",
+      "size": 3956234,
+      "sha256": "749467d300586738ec092af6e21166b3128e4ca0cf6bf5b52046b5ac163890f8"
+    },
+    {
+      "path": "stock/SM-R390_00022_256x402.bin",
+      "size": 4118877,
+      "sha256": "d5188726289b1149b5ee3ae006c9d9412cddeb07e7a60e516f7fd68b648a10ed"
+    },
+    {
+      "path": "stock/SM-R390_00023_256x402.bin",
+      "size": 3796520,
+      "sha256": "c06adcfdc40f9bd2d3490f6889c5281162fd7ed488fc060aa9b28c71e7dc5946"
+    },
+    {
+      "path": "stock/SM-R390_00024_256x402.bin",
+      "size": 3563574,
+      "sha256": "51b2dcd78175e0eba5ddf3c5e689a129aced628bc7010555b6b076f202cf269b"
+    },
+    {
+      "path": "stock/SM-R390_00025_256x402.bin",
+      "size": 2030826,
+      "sha256": "32e8c18b0bf6982a063d2d37a31ca4a2b022e3367d5e234b56a2eadbb396a150"
+    },
+    {
+      "path": "stock/SM-R390_00026_256x402.bin",
+      "size": 2733024,
+      "sha256": "d5ba8a949218b69c324c3de62e52005240fcb3c44a9c81d184cc4700b08ce05e"
+    },
+    {
+      "path": "stock/SM-R390_00027_256x402.bin",
+      "size": 2772871,
+      "sha256": "15449a89a11d0822ab2f3c146a5bd51bf3b69412d0ac213a7b429bf10f6d1bf3"
+    },
+    {
+      "path": "stock/SM-R390_00028_256x402.bin",
+      "size": 3073084,
+      "sha256": "8e02cb7d60ae03c5dcc19db46caca70877f789873370861f486a4a6a36cc99c6"
+    },
+    {
+      "path": "stock/SM-R390_00029_256x402.bin",
+      "size": 2005119,
+      "sha256": "ee0ad94a222550d5132fa5d3b63180ae7cbf9ee8fd98cb1e28011fcb2dddc048"
+    },
+    {
+      "path": "stock/SM-R390_00030_256x402.bin",
+      "size": 3031594,
+      "sha256": "7f5dc17379a12dc91a674ce59a67e14c404b912c1595b9d1fd0a4153d6009e8d"
+    },
+    {
+      "path": "stock/SM-R390_00031_256x402.bin",
+      "size": 2992560,
+      "sha256": "43e1d05ecce5d165631fb3702269bdcfccbe32a30b86beaa99a79c7d3f543dbb"
+    },
+    {
+      "path": "stock/SM-R390_00032_256x402.bin",
+      "size": 1934156,
+      "sha256": "3c99ea327094ac97080f2fd87675df62f732c02e669b054a2191d81b1bf69943"
+    },
+    {
+      "path": "stock/SM-R390_00033_256x402.bin",
+      "size": 1422576,
+      "sha256": "93bb5297c17139f22320ba0672b5d8db88137cbdf1ea6844f70e25328debd32c"
+    },
+    {
+      "path": "stock/SM-R390_00034_256x402.bin",
+      "size": 3308484,
+      "sha256": "44ddfb5d85ff4c0caf3c249b2de6de1b2b660b0c31e0e511610239dd6f356b01"
+    },
+    {
+      "path": "stock/SM-R390_00035_256x402.bin",
+      "size": 1754773,
+      "sha256": "1f0a2c33664bcfc5eb26ff7d2432d83a7c00de43f9d96c778a140f9ad2992d13"
+    },
+    {
+      "path": "stock/SM-R390_00036_256x402.bin",
+      "size": 1669783,
+      "sha256": "2f63ad9500c38f3f9e7e51bbc98b83764f59f5b690c5f1a978b42182dc11e3de"
+    },
+    {
+      "path": "stock/SM-R390_00038_256x402.bin",
+      "size": 3491332,
+      "sha256": "8c5abbc33bbfb9b138fe0e0e54e7384864e147e2ce27ef31457a5d37dc838f7f"
+    },
+    {
+      "path": "stock/SM-R390_00039_256x402.bin",
+      "size": 1868033,
+      "sha256": "f29e17dc5237cf9c991525000d39be571743b8a442f4e421cffc12a178635bcc"
+    },
+    {
+      "path": "stock/SM-R390_00043_256x402.bin",
+      "size": 2108241,
+      "sha256": "4b1218fdf3123ef3ac09521db08ae8cf49d21a2be376e891b8c706995bf7737d"
+    },
+    {
+      "path": "stock/SM-R390_00044_256x402.bin",
+      "size": 1651875,
+      "sha256": "035cd81db477e108b470e66400912358ac26e967d7b2eecf246b3b2acd2ef9d0"
+    },
+    {
+      "path": "stock/SM-R390_00046_256x402.bin",
+      "size": 1611265,
+      "sha256": "b71f60a843048d78151799936d1f030fd5ff1691ef8d7db1a67fca01cd27f755"
+    },
+    {
+      "path": "stock/SM-R390_00047_256x402.bin",
+      "size": 2097523,
+      "sha256": "3417a7a2f47717496c0566044849fd2e040f5bbe16af969dffe936ef890defc5"
+    },
+    {
+      "path": "stock/SM-R390_00048_256x402.bin",
+      "size": 1909073,
+      "sha256": "68371e42d675a5807fd4e76a9c803c2d5763319f6a4a7b5c584ea5124547bc5e"
+    },
+    {
+      "path": "stock/SM-R390_00049_256x402.bin",
+      "size": 1972487,
+      "sha256": "535132a887ac0df39d292a6766f47bce36456109804231239fec0f0cb8e1718f"
+    },
+    {
+      "path": "stock/SM-R390_00050_256x402.bin",
+      "size": 2500955,
+      "sha256": "ad08fd3f902d9d7f6be1c5cbcb7f777e25d874e370ef92457a1a3cfacc88aadc"
+    },
+    {
+      "path": "stock/SM-R390_00051_256x402.bin",
+      "size": 2078970,
+      "sha256": "24d2d15ba0710a167b5a288ce89235b95e219c8330878383c9059f27091e7e80"
+    },
+    {
+      "path": "stock/SM-R390_00057_256x402.bin",
+      "size": 1781453,
+      "sha256": "05319f6acf09385ede21a73f0f59d3957947cb6a11b4e6e5c0abc33fba102b53"
+    },
+    {
+      "path": "stock/SM-R390_00058_256x402.bin",
+      "size": 3974922,
+      "sha256": "c5b80b4ee5490f1ef9de0376140ef45b89cd1a499468b7ce65245ae9936e68f6"
+    },
+    {
+      "path": "stock/SM-R390_00059_256x402.bin",
+      "size": 2037527,
+      "sha256": "91a32a3c775f6897a0d61418e53f72642f5173da295f2dc26be4b7360cf5c9fc"
+    },
+    {
+      "path": "stock/SM-R390_00060_256x402.bin",
+      "size": 1776472,
+      "sha256": "31c2a6ea2990172bf67edc73c611c7967d5fc15e06c0b064b7fefcc330dc8992"
+    },
+    {
+      "path": "stock/SM-R390_00061_256x402.bin",
+      "size": 1640018,
+      "sha256": "e0a35ad303be6e98af17bf5bc2798d07142f195eb5784dc28a393a1ecc950396"
+    },
+    {
+      "path": "stock/SM-R390_00064_256x402.bin",
+      "size": 1503161,
+      "sha256": "b866e38fe2cf7709484ce68146457e51bf3852e7fdb00f2f066c84fb25651446"
+    },
+    {
+      "path": "stock/SM-R390_00066_256x402.bin",
+      "size": 2310320,
+      "sha256": "1e2934ab7d7efebb113caa566751bc988862711b84c1078d2c5c9f47cf170652"
+    },
+    {
+      "path": "stock/SM-R390_00068_256x402.bin",
+      "size": 1678320,
+      "sha256": "1be66d2f7c43c2254d16012ed887ad526d99342f0fcf21a685a8356275526b51"
+    },
+    {
+      "path": "stock/SM-R390_00069_256x402.bin",
+      "size": 2154395,
+      "sha256": "13cda5e4458a9f8df0411931355df8cb1a0032c12e73598c2a493385e17212ed"
+    },
+    {
+      "path": "stock/SM-R390_00070_256x402.bin",
+      "size": 2245961,
+      "sha256": "0b0353f6c8db6fdb737d12d4f05ed7223ac3d8b704a46f1133addb5ae121b453"
+    },
+    {
+      "path": "stock/SM-R390_00071_256x402.bin",
+      "size": 2002149,
+      "sha256": "8d475ee3d000a58b54a84290d543bd8e211c77db37771263e646317e4e0e9ef1"
+    },
+    {
+      "path": "stock/SM-R390_00072_256x402.bin",
+      "size": 4149034,
+      "sha256": "d3672f4bbcc387ad59347cd30c16c0729834a209f3b0b214dea2b3cad7813577"
+    },
+    {
+      "path": "stock/SM-R390_00074_256x402.bin",
+      "size": 1778284,
+      "sha256": "e711467ba7273d47a42ef222aa55441f190ee8ea4cf523e8885c7a73916e605e"
+    },
+    {
+      "path": "stock/SM-R390_00076_256x402.bin",
+      "size": 3283019,
+      "sha256": "39666e67e3048450b5502080e30d7d99968f385d76a1be2d781e5dee8f5476ae"
+    },
+    {
+      "path": "stock/SM-R390_00077_256x402.bin",
+      "size": 2814363,
+      "sha256": "d05079151b42f7978b4b888aa67c24a4e0f940410ebff1c691b8d7b610e570d5"
+    },
+    {
+      "path": "stock/SM-R390_00078_256x402.bin",
+      "size": 1741684,
+      "sha256": "5a3719c637bf32c9f0875c1a742164c2cebcf1eb28907a4f96e806414cbaa2b4"
+    },
+    {
+      "path": "stock/SM-R390_00079_256x402.bin",
+      "size": 3038619,
+      "sha256": "492aff29790c343ea922277094652d8f6f20dfb6138de39696bd654e13d3be75"
+    },
+    {
+      "path": "stock/SM-R390_00080_256x402.bin",
+      "size": 1943470,
+      "sha256": "4bbfd89a18de6b29fa0917d63a6e54916207ee1634fc84639170a21a6cda37a2"
+    },
+    {
+      "path": "stock/SM-R390_00081_256x402.bin",
+      "size": 1619508,
+      "sha256": "b67d1cdcf39349955846ec2b31c38598f8d9127fc757bdf5575f7c44f8c13a4e"
+    },
+    {
+      "path": "stock/SM-R390_00083_256x402.bin",
+      "size": 1522980,
+      "sha256": "2094deabc5a6809462a10ced8fb2eeaaef33a53fa32be338db0dc868a9a2a16a"
+    },
+    {
+      "path": "stock/SM-R390_00087_256x402.bin",
+      "size": 2381532,
+      "sha256": "e00ba03e7aa8fce4d0c427d4c6b2c2f17a361cf1128a0dbb911103d4bdc8b6e9"
+    },
+    {
+      "path": "stock/SM-R390_00089_256x402.bin",
+      "size": 3628344,
+      "sha256": "84f7ac15c264718d446cd530c53ca4fb2fa3df4f10c16bf8d0a0be87c0978a74"
+    },
+    {
+      "path": "stock/SM-R390_00092_256x402.bin",
+      "size": 1930613,
+      "sha256": "4f2c94c2ec1407324bfe1199f67930ad19781b99f1eb51ac406b0f1bfe8d404f"
+    },
+    {
+      "path": "stock/SM-R390_00093_256x402.bin",
+      "size": 1755990,
+      "sha256": "97e4bb90c35dc073ada0458befb77bf6b0d04edfa028e72d60b8a2316f31f0c6"
+    },
+    {
+      "path": "stock/SM-R390_00094_256x402.bin",
+      "size": 1376684,
+      "sha256": "93a52deca61f164ce5b1a4fb6ecd09dee70741cf5e5fabf8739aa45a72d2cee4"
+    },
+    {
+      "path": "stock/SM-R390_00096_256x402.bin",
+      "size": 1927805,
+      "sha256": "b5574fe3121dc9d751b604cddf0e091cb36885bd8684b1399edaa2fc9ae4675f"
+    },
+    {
+      "path": "stock/SM-R390_00097_256x402.bin",
+      "size": 1338236,
+      "sha256": "da6b854baafbdfb4f601fc5cabd49ad580e4e167d4d19152117f80c4f31ad057"
+    },
+    {
+      "path": "stock/SM-R390_00099_256x402.bin",
+      "size": 1946212,
+      "sha256": "e4528e8abd901437a24d01dccdec38562804e6f87a6c4b7afac389f1b751eb4f"
+    },
+    {
+      "path": "stock/SM-R390_00100_256x402.bin",
+      "size": 3062172,
+      "sha256": "4ac175766c9ac64a908f1e1287022fc0c08dd5ff24cda8865ae9dd870749d148"
+    },
+    {
+      "path": "stock/SM-R390_00101_256x402.bin",
+      "size": 1583700,
+      "sha256": "481751b6e646c4a59fe0f000f096c1c3f363f45ddd8fccc851bafd6d5a2c1a19"
+    },
+    {
+      "path": "stock/SM-R390_00102_256x402.bin",
+      "size": 2011013,
+      "sha256": "89c1c55e7ca243f546a724b29c4be80cddd3755b23784f1b320ae6e6396c9104"
+    },
+    {
+      "path": "stock/SM-R390_00103_256x402.bin",
+      "size": 1711101,
+      "sha256": "493c40837c53413cea913d8c9d1549d7b631244b5e73b2ab8b0f22816f8f71ab"
+    },
+    {
+      "path": "stock/SM-R390_00104_256x402.bin",
+      "size": 3776274,
+      "sha256": "2680091dfcee97c9b6b94331dfc449c663175ac7b591f4ecdc377dbed0f1eec4"
+    },
+    {
+      "path": "stock/SM-R390_00105_256x402.bin",
+      "size": 2450915,
+      "sha256": "7c26f8a8d3bfa62fb5b8ebba6932a7cd4a931d965dbe0c0cee17a33636696ee7"
+    },
+    {
+      "path": "stock/SM-R390_00106_256x402.bin",
+      "size": 1880368,
+      "sha256": "af34ca4ded7e49311fbe522f9e07112ffd8e8ee2bcb50743eb5fc67113dedffc"
+    },
+    {
+      "path": "stock/SM-R390_00107_256x402.bin",
+      "size": 1643184,
+      "sha256": "f2b880b447510667961c118e49bbcf6fa6e194c7b911b4ffe011f26b964e6116"
+    },
+    {
+      "path": "stock/SM-R390_00108_256x402.bin",
+      "size": 2583103,
+      "sha256": "fad423628f5aa9161b283063beba6d5b7661d0713c7ba42c117b35b5b4c1c7b1"
+    },
+    {
+      "path": "stock/SM-R390_00109_256x402.bin",
+      "size": 1794228,
+      "sha256": "3b3fb68946e8b649d660b17bf4c217f8dae0e4b53caf99b168fe1aa84afe47ff"
+    },
+    {
+      "path": "stock/SM-R390_00110_256x402.bin",
+      "size": 1778545,
+      "sha256": "8b8ec3a2f48ba857d88da9e83629d5b128f514917f53b840c9a8489d0000c0f3"
+    },
+    {
+      "path": "stock/SM-R390_00111_256x402.bin",
+      "size": 2475728,
+      "sha256": "936f571fc83a9f09f8496a3fb4433c04c3c0507e2da8828080ef61310dc92600"
+    },
+    {
+      "path": "stock/SM-R390_00112_256x402.bin",
+      "size": 3874204,
+      "sha256": "ecaa62ad6562690a6c31ec8c510b41594d165d265ac76865d6099a924033b51b"
+    },
+    {
+      "path": "stock/SM-R390_00113_256x402.bin",
+      "size": 2366799,
+      "sha256": "57f6425ccbb85a90feec9a165eb6d0aecfa3bd6950da00d46ab27e32f10432a6"
+    },
+    {
+      "path": "stock/SM-R390_00114_256x402.bin",
+      "size": 2401532,
+      "sha256": "c5be5379c3b0feadd5c75b5e117b3ee11d6f7628fd1872be9fd3015b0463424f"
+    },
+    {
+      "path": "stock/SM-R390_00115_256x402.bin",
+      "size": 2367855,
+      "sha256": "1c462a3c6e1299116097bd5c44b4785e0c541c1b7ce624ad6af45debf6206d51"
+    },
+    {
+      "path": "stock/SM-R390_00116_256x402.bin",
+      "size": 1916613,
+      "sha256": "7d58d59be8170d860ac74eb91f0fea77b0fab81252c8144e2c395f195237474e"
+    },
+    {
+      "path": "stock/SM-R390_00117_256x402.bin",
+      "size": 2014489,
+      "sha256": "c34c2a89a3a1707269022ece4b2bfcb1f904173a3199660794bc2d275b679c00"
+    },
+    {
+      "path": "stock/SM-R390_00118_256x402.bin",
+      "size": 1921781,
+      "sha256": "2eff3b01f5ef259c1103e997a27a5f902ccb86782854df4b6ecf268afdae2bc4"
+    },
+    {
+      "path": "stock/SM-R390_00119_256x402.bin",
+      "size": 1832395,
+      "sha256": "2380dd04b3851e382888fef66b6845661e2fc4585dbdd71f733e1dd3437b23d1"
+    },
+    {
+      "path": "stock/SM-R390_00120_256x402.bin",
+      "size": 2173032,
+      "sha256": "78338134ee6636fbccbcbbd42014276ef096f5ba391a702311a0001bab3a9a4b"
+    },
+    {
+      "path": "stock/SM-R390_00121_256x402.bin",
+      "size": 1479763,
+      "sha256": "bf113cc6402aa3c824fbe7e772c835a266cc4f512b4a8660e33be16763898f7f"
+    },
+    {
+      "path": "stock/SM-R390_00122_256x402.bin",
+      "size": 2094591,
+      "sha256": "6f099ec842815d2b3d0be32c774612d965c56b908f686ed5904b5859a7b69876"
+    },
+    {
+      "path": "stock/SM-R390_00123_256x402.bin",
+      "size": 2752796,
+      "sha256": "4c8d4677a70f3f0e86e9038ee1a69041826c463905f04371af6dd0794969b4fc"
+    },
+    {
+      "path": "stock/SM-R390_00124_256x402.bin",
+      "size": 1640251,
+      "sha256": "f4ff346ae6990fe23d60b01857baf7314c9cd2b3e2d9ca354d7ad8a634f4f7b7"
+    }
+  ]
+}
