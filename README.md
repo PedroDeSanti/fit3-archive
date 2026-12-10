@@ -12,7 +12,7 @@ open-source watch-face editor, reads its stock faces and fonts from here.
 | `manifest.json` | The size and sha256 of every file, to check a copy from any mirror |
 
 The files are served with open CORS at `https://pedrodesanti.github.io/fit3-archive/<path>`. A copy is kept on the
-Internet Archive.
+Internet Archive at https://archive.org/details/galaxy-fit3-sm-r390-archive.
 
 A weekly workflow adds the faces Samsung's store gains, for as long as the store is up.
 
