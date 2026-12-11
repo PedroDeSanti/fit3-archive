@@ -1,0 +1,1032 @@
+[
+  {
+    "id": 2,
+    "name": "Layered circles",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f6f6f6"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Basic dashboard",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#202020"
+      },
+      {
+        "style": 1,
+        "colour": "#f4f5f4"
+      },
+      {
+        "style": 2,
+        "colour": "#202020"
+      },
+      {
+        "style": 3,
+        "colour": "#d5d9f4"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Tracker2",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f2f2f2"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Digital heart",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f6f6f6"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Info 4",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f6f6f6"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Info 1",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#ccc9c8"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Info 2",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f8f8f8"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Info 3",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f8f8f8"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Info 5",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f5f5f5"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Big info",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f6f6f6"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Wish",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#1884f3"
+      },
+      {
+        "style": 1,
+        "colour": "#18ecdc"
+      },
+      {
+        "style": 2,
+        "colour": "#dca861"
+      },
+      {
+        "style": 3,
+        "colour": "#18ec31"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Date window",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#fae89e"
+      },
+      {
+        "style": 1,
+        "colour": "#78e9a8"
+      },
+      {
+        "style": 2,
+        "colour": "#f2ab98"
+      },
+      {
+        "style": 3,
+        "colour": "#cca3e1"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Tracker 1",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f2f2f2"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Progress gauge 1",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#fcf8fc"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Simple",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#9db1f3"
+      },
+      {
+        "style": 1,
+        "colour": "#f2c4db"
+      },
+      {
+        "style": 2,
+        "colour": "#f2c165"
+      },
+      {
+        "style": 3,
+        "colour": "#957cdc"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Large",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#fafafa"
+      },
+      {
+        "style": 1,
+        "colour": "#ea8bfa"
+      },
+      {
+        "style": 2,
+        "colour": "#41cefa"
+      },
+      {
+        "style": 3,
+        "colour": "#a1b7fa"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Big Time",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#fafa72"
+      },
+      {
+        "style": 2,
+        "colour": "#fa688e"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Active",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#7ddab0"
+      },
+      {
+        "style": 1,
+        "colour": "#e2c0b7"
+      },
+      {
+        "style": 2,
+        "colour": "#c4c4f5"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Dynamic digital",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#afcc90"
+      },
+      {
+        "style": 1,
+        "colour": "#98b5db"
+      },
+      {
+        "style": 2,
+        "colour": "#e5bb8a"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Progress gauge 2",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#faf6fa"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Info brick",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#a1befb"
+      },
+      {
+        "style": 1,
+        "colour": "#dde2e6"
+      },
+      {
+        "style": 2,
+        "colour": "#fae6df"
+      },
+      {
+        "style": 3,
+        "colour": "#e3d5fa"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Flower",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f2f1f2"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Color Pie",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f8f8f8"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Landscape painting",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#6fa3ad"
+      },
+      {
+        "style": 1,
+        "colour": "#ae7137"
+      },
+      {
+        "style": 2,
+        "colour": "#d7a09f"
+      },
+      {
+        "style": 3,
+        "colour": "#86c29e"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Spring ducks",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#597418"
+      },
+      {
+        "style": 1,
+        "colour": "#185872"
+      },
+      {
+        "style": 2,
+        "colour": "#721818"
+      },
+      {
+        "style": 3,
+        "colour": "#727018"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Sand dune",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f5eae8"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Activity arc",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#28da67"
+      },
+      {
+        "style": 1,
+        "colour": "#6f98f5"
+      },
+      {
+        "style": 2,
+        "colour": "#f54e9f"
+      },
+      {
+        "style": 3,
+        "colour": "#5eecf5"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Mirrored curves",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#ecafe5"
+      },
+      {
+        "style": 1,
+        "colour": "#b7c6ec"
+      },
+      {
+        "style": 2,
+        "colour": "#ecafb6"
+      },
+      {
+        "style": 3,
+        "colour": "#90a8ec"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Simple data",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f9f9f9"
+      },
+      {
+        "style": 1,
+        "colour": "#ed9a6e"
+      },
+      {
+        "style": 2,
+        "colour": "#72b3e4"
+      },
+      {
+        "style": 3,
+        "colour": "#8bd09b"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Detailed dashboard",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#e2fafa"
+      },
+      {
+        "style": 1,
+        "colour": "#facfb1"
+      },
+      {
+        "style": 2,
+        "colour": "#d1fab1"
+      },
+      {
+        "style": 3,
+        "colour": "#bad7fa"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Staggered blocks",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#bdb7df"
+      },
+      {
+        "style": 1,
+        "colour": "#fcdfd5"
+      },
+      {
+        "style": 2,
+        "colour": "#dde0e4"
+      },
+      {
+        "style": 3,
+        "colour": "#b4cedd"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Partial ring",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f9f9f9"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Blending colors",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#202020"
+      },
+      {
+        "style": 1,
+        "colour": "#202020"
+      },
+      {
+        "style": 2,
+        "colour": "#202020"
+      },
+      {
+        "style": 3,
+        "colour": "#202020"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Equalizer",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#202020"
+      },
+      {
+        "style": 1,
+        "colour": "#f9f9f9"
+      },
+      {
+        "style": 2,
+        "colour": "#f96700"
+      },
+      {
+        "style": 3,
+        "colour": "#f9ca00"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Dreamy depth",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#6e96f2"
+      },
+      {
+        "style": 1,
+        "colour": "#6eeef2"
+      },
+      {
+        "style": 2,
+        "colour": "#10c55e"
+      },
+      {
+        "style": 3,
+        "colour": "#e32ac3"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Angled info",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#fafafa"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Three rings",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#fbfbfb"
+      },
+      {
+        "style": 1,
+        "colour": "#fbfbfb"
+      },
+      {
+        "style": 2,
+        "colour": "#f1d1d2"
+      },
+      {
+        "style": 3,
+        "colour": "#fafafa"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Time frame",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#76a3d2"
+      },
+      {
+        "style": 1,
+        "colour": "#c68a41"
+      },
+      {
+        "style": 2,
+        "colour": "#bd8a7a"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Four rings",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#dddedd"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "name": "3D time",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f2be91"
+      },
+      {
+        "style": 1,
+        "colour": "#efa1b4"
+      },
+      {
+        "style": 2,
+        "colour": "#b0b0e0"
+      },
+      {
+        "style": 3,
+        "colour": "#c0aced"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Step streak",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#d9a88b"
+      },
+      {
+        "style": 1,
+        "colour": "#d8d2d2"
+      },
+      {
+        "style": 2,
+        "colour": "#d8aca0"
+      },
+      {
+        "style": 4,
+        "colour": "#b6d8d8"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Modern life",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#530000"
+      },
+      {
+        "style": 1,
+        "colour": "#fae2ba"
+      },
+      {
+        "style": 2,
+        "colour": "#391d8a"
+      },
+      {
+        "style": 3,
+        "colour": "#530000"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Activity bars",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#eeedee"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Peaceful peak",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#fafafa"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Puzzle time",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#fbfafb"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Roaming Clock",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#202020"
+      },
+      {
+        "style": 1,
+        "colour": "#202020"
+      },
+      {
+        "style": 2,
+        "colour": "#202020"
+      },
+      {
+        "style": 3,
+        "colour": "#202020"
+      },
+      {
+        "style": 4,
+        "colour": "#202020"
+      },
+      {
+        "style": 5,
+        "colour": "#f5f5f5"
+      },
+      {
+        "style": 6,
+        "colour": "#d5d9f4"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Fitness pro 1",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f9f9f9"
+      },
+      {
+        "style": 1,
+        "colour": "#f9f9f9"
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Colorbands",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f2f1f2"
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Digital",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#dddcdd"
+      },
+      {
+        "style": 1,
+        "colour": "#3289df"
+      },
+      {
+        "style": 2,
+        "colour": "#2ed4df"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Fitness pro 2",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#d1e651"
+      },
+      {
+        "style": 1,
+        "colour": "#79d7da"
+      },
+      {
+        "style": 2,
+        "colour": "#fabb08"
+      },
+      {
+        "style": 3,
+        "colour": "#408bfa"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Fitness pro 3",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#78d5d9"
+      },
+      {
+        "style": 1,
+        "colour": "#d0e551"
+      },
+      {
+        "style": 2,
+        "colour": "#f8c9b9"
+      },
+      {
+        "style": 3,
+        "colour": "#b8aef8"
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Dot pattern",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f7f7f7"
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Step count",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f6f6f6"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Multiplex digital",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#ececec"
+      },
+      {
+        "style": 1,
+        "colour": "#202020"
+      },
+      {
+        "style": 2,
+        "colour": "#dd5e89"
+      },
+      {
+        "style": 3,
+        "colour": "#ececec"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Black and white",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#d9d8d9"
+      },
+      {
+        "style": 1,
+        "colour": "#faf2fa"
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Panel gradient",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#fbfbfb"
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Hanging ribbons",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#fafafa"
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Floating silk",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#e2e3e2"
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Candy companions",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#202020"
+      },
+      {
+        "style": 1,
+        "colour": "#202020"
+      },
+      {
+        "style": 2,
+        "colour": "#f9f9f9"
+      },
+      {
+        "style": 3,
+        "colour": "#202020"
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Spiral",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f7f7f7"
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Classic digital",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#fafafa"
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "name": "Cosmic city",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f2f2f2"
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Mountain scape",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#202020"
+      },
+      {
+        "style": 1,
+        "colour": "#f7bd97"
+      },
+      {
+        "style": 2,
+        "colour": "#90a5b8"
+      },
+      {
+        "style": 3,
+        "colour": "#095942"
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Dissolving digital",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#d8d5d8"
+      },
+      {
+        "style": 1,
+        "colour": "#6596d2"
+      },
+      {
+        "style": 2,
+        "colour": "#ca66b0"
+      },
+      {
+        "style": 3,
+        "colour": "#969fd6"
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Activity lanes",
+    "styles": [
+      {
+        "style": 0,
+        "colour": "#f7f6f7"
+      }
+    ]
+  }
+]
