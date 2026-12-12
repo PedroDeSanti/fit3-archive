@@ -11,7 +11,7 @@ open-source watch-face editor, reads its stock faces and fonts from here.
 | `stock/time.json`, `stock/time/` | The stock faces whose time is four digit pictures, with each of their styles that draws it differently (`[{ id, name, styles: [{ style, colour }] }]`), and that time at 10:08 (`<id>-<style>.png`). Written by Tique's `scripts/stock-thumbnails.ts` |
 | `firmware/R390XXU0AZA3/` | The R390XXU0AZA3 firmware: `stock-aza3.bin`, the update package as Samsung ships it, and `main-aza3.bin`, the main program taken out of it |
 | `firmware/R390XXU0AZA3/languages/` | The 69 language packs of that package, unzipped as the watch keeps the chosen one at `/user/language.res`: the interface's strings and the fonts it draws them with, some of which watch faces use too (`scripts/languages.py` takes them out) |
-| `fonts/fontpack.json` | The text glyphs the firmware draws faces with, extracted from that firmware's ROM by Tique's emulator |
+| `fonts/fontpack.json` | The text glyphs the firmware draws faces with, extracted from that firmware's ROM by Tique's emulator; the Roboto fonts the watch keeps in NAND are rebuilt from Google's free Roboto TTFs (Apache-2.0) and marked `reconstructed` |
 | `manifest.json` | The size and sha256 of every file, to check a copy from any mirror |
 
 The files are served with open CORS at `https://pedrodesanti.github.io/fit3-archive/<path>`. A copy is kept on the
