@@ -19,7 +19,7 @@
       },
       {
         "style": 1,
-        "colour": "#f4f5f4"
+        "colour": "#f4f4f4"
       },
       {
         "style": 2,
@@ -107,7 +107,7 @@
     "styles": [
       {
         "style": 0,
-        "colour": "#f6f6f6"
+        "colour": "#f6f5f6"
       }
     ]
   },
@@ -121,15 +121,15 @@
       },
       {
         "style": 1,
-        "colour": "#18ecdc"
+        "colour": "#18ebdb"
       },
       {
         "style": 2,
-        "colour": "#dca861"
+        "colour": "#dca761"
       },
       {
         "style": 3,
-        "colour": "#18ec31"
+        "colour": "#18eb31"
       }
     ]
   },
@@ -161,6 +161,10 @@
     "styles": [
       {
         "style": 0,
+        "colour": "#f2f2f2"
+      },
+      {
+        "style": 1,
         "colour": "#f2f2f2"
       }
     ]
@@ -307,7 +311,7 @@
     "styles": [
       {
         "style": 0,
-        "colour": "#f2f1f2"
+        "colour": "#f1f1f1"
       }
     ]
   },
@@ -353,7 +357,7 @@
       },
       {
         "style": 1,
-        "colour": "#185872"
+        "colour": "#185871"
       },
       {
         "style": 2,
@@ -403,11 +407,11 @@
     "styles": [
       {
         "style": 0,
-        "colour": "#ecafe5"
+        "colour": "#ecafe4"
       },
       {
         "style": 1,
-        "colour": "#b7c6ec"
+        "colour": "#b6c6ec"
       },
       {
         "style": 2,
@@ -415,7 +419,7 @@
       },
       {
         "style": 3,
-        "colour": "#90a8ec"
+        "colour": "#90a7ec"
       }
     ]
   },
@@ -713,7 +717,7 @@
     "styles": [
       {
         "style": 0,
-        "colour": "#fbfafb"
+        "colour": "#fbfbfb"
       }
     ]
   },
@@ -771,7 +775,7 @@
     "styles": [
       {
         "style": 0,
-        "colour": "#f2f1f2"
+        "colour": "#f1f1f1"
       }
     ]
   },
@@ -803,7 +807,7 @@
       },
       {
         "style": 1,
-        "colour": "#79d7da"
+        "colour": "#79d6da"
       },
       {
         "style": 2,
@@ -829,11 +833,11 @@
       },
       {
         "style": 2,
-        "colour": "#f8c9b9"
+        "colour": "#f7c9b9"
       },
       {
         "style": 3,
-        "colour": "#b8aef8"
+        "colour": "#b8adf8"
       }
     ]
   },
@@ -889,7 +893,7 @@
       },
       {
         "style": 1,
-        "colour": "#faf2fa"
+        "colour": "#faf3fa"
       }
     ]
   },
